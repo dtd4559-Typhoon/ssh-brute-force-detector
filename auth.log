@@ -1,0 +1,15 @@
+Oct 14 09:11:03 jump-01 sshd[241]: Failed password for lina from 192.0.2.18 port 50331 ssh2
+Oct 14 09:11:19 jump-01 sshd[245]: Accepted publickey for lina from 192.0.2.18 port 50332 ssh2
+Oct 14 09:12:00 jump-01 CRON[248]: pam_unix(cron:session): session opened for user root
+Oct 14 09:12:08 jump-01 sshd[251]: Failed password for deploy from 203.0.113.42 port 54101 ssh2
+Oct 14 09:12:41 jump-01 sshd[254]: Failed password for deploy from 203.0.113.42 port 54102 ssh2
+Oct 14 09:13:19 jump-01 sshd[262]: Failed password for deploy from 203.0.113.42 port 54103 ssh2
+Oct 14 09:13:54 jump-01 sshd[272]: Failed password for deploy from 203.0.113.42 port 54104 ssh2
+Oct 14 09:14:03 jump-01 sshd[281]: Failed password for deploy from 203.0.113.42 port 54105 ssh2
+Oct 14 09:14:21 jump-01 sshd[286]: Accepted password for deploy from 203.0.113.42 port 54106 ssh2
+Oct 14 09:16:31 files-02 sshd[314]: Invalid user backup from 198.51.100.77 port 62100
+Oct 14 09:16:31 files-02 sshd[314]: Failed password for invalid user backup from 198.51.100.77 port 62100 ssh2
+Oct 14 09:16:48 files-02 sshd[315]: Failed password for invalid user backup from 198.51.100.77 port 62101 ssh2
+Oct 14 09:17:04 files-02 sshd[316]: Failed password for invalid user backup from 198.51.100.77 port 62102 ssh2
+Oct 14 09:17:20 files-02 sshd[317]: Failed password for invalid user backup from 198.51.100.77 port 62103 ssh2
+Oct 14 09:17:54 files-02 sshd[319]: Failed password for invalid user backup from 198.51.100.77 port 62104 ssh2

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+/output/
+/private/
+*.log
+*.pcap
+*.pcapng
+*.json
+!auth.log
+!office.pcap
+!sample-*.json
